@@ -89,3 +89,13 @@ print(libro2.leer(25))
 ```
 
 Cada objeto mantiene sus propios atributos. Por ejemplo, `libro1.leidas` puede ser `88`, mientras que `libro2.leidas` puede ser `25`.
+
+## Cómo ejecutar el programa
+
+Primero abre una terminal dentro de la carpeta del proyecto y ejecuta:
+
+```powershell
+python CLASE_poo.py
+```
+
+La terminal mostrará la descripción del libro y el progreso de lectura.
